@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://priyanshu-19.pages.dev/">
-  <img src="./public/header.svg" width="100%" alt="Priyanshu Barapatre" />
+  <img src="https://raw.githubusercontent.com/priyanshu19032007/my_portfolio/main/public/header.svg" width="100%" alt="Priyanshu Barapatre" />
 </a>
 
 <br />
 
 <a href="https://priyanshu-19.pages.dev/">
-  <img src="./public/stack.svg" width="100%" alt="Language Stack" />
+  <img src="https://raw.githubusercontent.com/priyanshu19032007/my_portfolio/main/public/stack.svg" width="100%" alt="Language Stack" />
 </a>
 
 <br />
