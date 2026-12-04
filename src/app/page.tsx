@@ -109,11 +109,6 @@ const MILESTONES = [
   },
 ];
 
-/**
- * Dynamic Scroll-Triggered Figma Frame:
- * Stays unbuilt (scale 0, content hidden) until scrolled into view.
- * Triggers live cursor drawing every time you scroll to the section (once: false).
- */
 function FigmaConstructFrame({
   children,
   label = "Frame",
@@ -136,7 +131,6 @@ function FigmaConstructFrame({
       viewport={{ once: false, amount: 0.25 }}
       className={`group relative ${className}`}
     >
-      {/* Drawn Bounding Box */}
       <motion.div
         variants={{
           hidden: { scaleX: 0, scaleY: 0, opacity: 0 },
@@ -175,7 +169,6 @@ function FigmaConstructFrame({
         </span>
       </motion.div>
 
-      {/* Live Dragging Cursor (Hidden until section enters viewport, then drags & hovers) */}
       <motion.div
         variants={{
           hidden: { left: "0%", top: "0%", opacity: 0, scale: 0.8 },
@@ -205,7 +198,6 @@ function FigmaConstructFrame({
         </span>
       </motion.div>
 
-      {/* Content Stays Hidden Until Cursor Draws the Frame */}
       <motion.div
         variants={{
           hidden: { opacity: 0, y: 16, scale: 0.97 },
@@ -228,7 +220,6 @@ export default function PortfolioPage() {
   const [copied, setCopied] = useState<string | null>(null);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
-  // Apni Web3Forms key yahan paste karein
   const WEB3FORMS_ACCESS_KEY = "b5539e98-c1f3-4d4d-b528-d3f4877cdf45";
 
   const handleCopy = (text: string, key: string) => {
