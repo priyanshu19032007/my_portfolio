@@ -2,14 +2,12 @@
 
 <br />
 
-<!-- Circular Rim-Lit Avatar -->
 <a href="https://priyanshu-19.pages.dev/">
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/priyanshu19032007/my_portfolio/main/public/hero.png&w=240&h=240&fit=cover&mask=circle&bg=0A0A0A" width="150" height="150" alt="Priyanshu Barapatre" />
+  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/priyanshu19032007/my_portfolio/main/public/hero.png&w=240&h=240&fit=cover&mask=circle&bg=0A0A0A" width="145" height="145" alt="Priyanshu Barapatre" />
 </a>
 
-<!-- Animated Brutalist Name & Tagline -->
 <a href="https://priyanshu-19.pages.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=32&duration=2800&pause=1200&color=FF3B00&center=true&vCenter=true&width=760&height=65&lines=PRIYANSHU+BARAPATRE;AI+%26+FULL-STACK+BUILDER" alt="Priyanshu Barapatre" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=2800&pause=1200&color=FF3B00&center=true&vCenter=true&width=760&height=60&lines=PRIYANSHU+BARAPATRE;AI+%26+FULL-STACK+BUILDER" alt="Priyanshu Barapatre" />
 </a>
 
 <sub><code>SYSTEMS // COMPUTER VISION // INTERACTIVE WEB // KITS RAMTEK '29</code></sub>
@@ -29,13 +27,6 @@
 </p>
 
 <br />
-
-<!-- Live Site Preview -->
-<a href="https://priyanshu-19.pages.dev/">
-  <img src="https://image.thum.io/get/width/1200/crop/650/https://priyanshu-19.pages.dev/" alt="Priyanshu Portfolio Live" width="88%" />
-</a>
-
-<br /><br />
 
 ---
 
