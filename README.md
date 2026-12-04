@@ -3,7 +3,9 @@
 # PRIYANSHU BARAPATRE
 ### AI & Full-Stack Builder • Brutalist Canvas Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/LIVE_DEMO-priyanshu--19.pages.dev-FF3B00?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://priyanshu-19.pages.dev)
+**Live Website:** [https://priyanshu-19.pages.dev/](https://priyanshu-19.pages.dev/)
+
+[![Live Portfolio](https://img.shields.io/badge/LIVE_DEMO-priyanshu--19.pages.dev-FF3B00?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://priyanshu-19.pages.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js_16-0A0A0A?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-0A0A0A?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
