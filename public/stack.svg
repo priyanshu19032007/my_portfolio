@@ -1,0 +1,17 @@
+<svg width="1000" height="175" viewBox="0 0 1000 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="996" height="171" rx="16" fill="#0B0F19" stroke="#1F2937" stroke-width="2" />
+  <text x="32" y="36" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Language Stack</text>
+  <text x="968" y="36" fill="#6B7280" font-family="monospace" font-size="12" text-anchor="end">// stack_stats</text>
+  <rect x="32" y="54" width="936" height="10" rx="5" fill="#1F2937" />
+  <rect x="32" y="54" width="390" height="10" rx="5" fill="#3B82F6" />
+  <rect x="422" y="54" width="240" height="10" rx="5" fill="#FF3B00" />
+  <rect x="662" y="54" width="190" height="10" rx="5" fill="#10B981" />
+  <rect x="852" y="54" width="116" height="10" rx="5" fill="#A855F7" />
+  <g transform="translate(32, 92)" font-family="monospace" font-size="13">
+    <circle cx="6" cy="-4" r="5" fill="#3B82F6" /><text x="20" y="0" fill="#E5E7EB" font-weight="bold">Python</text><text x="160" y="0" fill="#9CA3AF">42%</text>
+    <circle cx="266" cy="-4" r="5" fill="#FF3B00" /><text x="280" y="0" fill="#E5E7EB" font-weight="bold">C / Systems</text><text x="430" y="0" fill="#9CA3AF">26%</text>
+    <circle cx="536" cy="-4" r="5" fill="#10B981" /><text x="550" y="0" fill="#E5E7EB" font-weight="bold">TypeScript / Next.js</text><text x="750" y="0" fill="#9CA3AF">20%</text>
+    <circle cx="836" cy="-4" r="5" fill="#A855F7" /><text x="850" y="0" fill="#E5E7EB" font-weight="bold">AI / CV</text><text x="935" y="0" fill="#9CA3AF">12%</text>
+  </g>
+  <text x="32" y="142" fill="#6B7280" font-family="monospace" font-size="12">● KITS Ramtek '29  •  YOLOv8 • FastAPI • OpenCV • Three.js • Raw C Sockets</text>
+</svg>
