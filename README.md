@@ -1,32 +1,79 @@
 <div align="center">
 
+<br />
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  ● PB.DEV                                    [ OPEN TO WORK ] │
+└─────────────────────────────────────────────────────────────┘
+```
+
 # PRIYANSHU BARAPATRE
-### AI & Full-Stack Builder • Brutalist Canvas Portfolio
 
-**Live Website:** [https://priyanshu-19.pages.dev/](https://priyanshu-19.pages.dev/)
+**`AI & FULL-STACK BUILDER`** &nbsp;•&nbsp; **`KITS RAMTEK '29`** &nbsp;•&nbsp; **`MAHARASHTRA, IN`**
 
-[![Live Portfolio](https://img.shields.io/badge/LIVE_DEMO-priyanshu--19.pages.dev-FF3B00?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://priyanshu-19.pages.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js_16-0A0A0A?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)](https://tailwindcss.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer_Motion-0A0A0A?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
+<br />
 
-</div>
+[![LIVE CANVAS](https://img.shields.io/badge/↗_ENTER_LIVE_PORTFOLIO-FF3B00?style=for-the-badge)](https://priyanshu-19.pages.dev/)
+&nbsp;
+[![GITHUB](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu19032007)
 
----
-
-## Featured Projects
-
-| # | Project | Domain | Tech Stack |
-| :--- | :--- | :--- | :--- |
-| **01** | **AIRNEST** | 3D Interactive Air-Quality & Weather Web App (22 Indian Languages + TTS) | Next.js, Three.js, TypeScript, Tailwind |
-| **02** | **RTO TRAJECTORY ENGINE** | Multi-State ANPR Surveillance & License Plate OCR Pipeline (SIH 2026) | Python, YOLOv8, ByteTrack, PaddleOCR, FastAPI |
-| **03** | **RAKSHAK AI** | Smart City Surveillance & Incident Response (3rd Place — GDG Code Rush) | Python, OpenCV, Firebase, Gemini API |
-| **04** | **GRAPH SOCIAL ENGINE** | Custom Multi-Client Raw C HTTP Socket Server & BFS/DFS Friend Graph | C, Raw Sockets, Graph Algorithms |
+<br />
 
 ---
 
-## Local Development
+### `// SELECTED_BUILDS`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong><code>01</code> &nbsp; AIRNEST</strong><br />
+      <sub>3D Interactive Air-Quality & Weather App</sub><br /><br />
+      <code>Next.js</code> <code>Three.js</code> <code>TypeScript</code> <code>22 Indian Languages</code>
+      <br /><br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong><code>02</code> &nbsp; RTO TRAJECTORY ENGINE</strong><br />
+      <sub>Multi-State ANPR & License Plate OCR • SIH '26</sub><br /><br />
+      <code>YOLOv8</code> <code>ByteTrack</code> <code>PaddleOCR</code> <code>FastAPI</code>
+      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong><code>03</code> &nbsp; RAKSHAK AI</strong><br />
+      <sub>Smart City Surveillance • 3rd Place GDG Code Rush</sub><br /><br />
+      <code>Python</code> <code>OpenCV</code> <code>Firebase</code> <code>Gemini API</code>
+      <br /><br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong><code>04</code> &nbsp; GRAPH SOCIAL ENGINE</strong><br />
+      <sub>Raw C Socket HTTP Server & Mutual-Friend Graph</sub><br /><br />
+      <code>C</code> <code>Raw Sockets</code> <code>BFS / DFS</code> <code>HTML/CSS</code>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+---
+
+### `// RUN_LOCALLY`
 
 ```bash
-npm install
-npm run dev
+git clone [https://github.com/priyanshu19032007/my_portfolio.git](https://github.com/priyanshu19032007/my_portfolio.git)
+cd my_portfolio && npm install && npm run dev
+```
+
+<br />
+
+<sub>DESIGNED & SHIPPED BY <strong>PRIYANSHU BARAPATRE</strong> &nbsp;•&nbsp; <a href="https://priyanshu-19.pages.dev/">priyanshu-19.pages.dev</a></sub>
+
+<br />
+
+</div>
