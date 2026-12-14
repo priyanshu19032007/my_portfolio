@@ -37,6 +37,14 @@
       <code>C</code> <code>Raw Sockets</code> <code>Graph Algorithms</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>● <a href="https://github.com/priyanshu19032007/SmartVoter">SMARTVOTER</a></strong><br />
+      <sub>Campaign poster face audit, duplicate collapsing &amp; regional OCR pipeline</sub><br /><br />
+      <code>FastAPI</code> <code>InsightFace</code> <code>SQLite</code>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br />
