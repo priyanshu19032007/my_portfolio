@@ -69,6 +69,19 @@ const PROJECTS = [
     stack: ["C", "Raw Sockets", "Graph Algorithms", "HTML/CSS"],
     link: "https://github.com/priyanshu19032007",
   },
+  {
+    num: "05",
+    title: "SMARTVOTER",
+    subtitle: "AI Political Campaign Poster Face Analyzer",
+    agent: "AI Agent",
+    agentColor: "#10B981",
+    points: [
+      "AI-powered political campaign poster face analyzer with duplicate face collapsing.",
+      "SQLite ECI affidavit matching and multilingual regional poster text extraction.",
+    ],
+    stack: ["FastAPI", "InsightFace", "SQLite", "Gemini", "Groq"],
+    link: "https://github.com/priyanshu19032007/SmartVoter",
+  },
 ];
 
 const STACK_ITEMS = [
